@@ -1,0 +1,48 @@
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.testimonial-card {
+  background-color: var(--white);
+  color: var(--dark);
+  padding: 40px 30px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+}
+
+.stars {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.review-text {
+  font-style: italic;
+  margin-bottom: 25px;
+  font-size: 16px;
+  color: var(--gray);
+  flex-grow: 1;
+}
+
+.reviewer {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--light-gray);
+  padding-top: 15px;
+}
+
+.reviewer-name {
+  font-weight: 700;
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.reviewer-location {
+  font-size: 14px;
+  color: var(--gray);
+}

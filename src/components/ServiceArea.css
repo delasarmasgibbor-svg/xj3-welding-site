@@ -1,0 +1,35 @@
+.service-area-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.service-area-desc {
+  color: var(--gray);
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.areas-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.area-tag {
+  background-color: var(--white);
+  color: var(--primary);
+  border: 1px solid var(--primary-light);
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all var(--transition-fast);
+}
+
+.area-tag:hover {
+  background-color: var(--primary);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
